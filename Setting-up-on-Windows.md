@@ -1,1 +1,7 @@
-ddd
+Note: We'll be using Python v.3.6.4 for this exercise so you'll need Windows 7 or higher. Windows XP and below are not supported.
+
+To setup Python on your Windows machine please follow these steps in order:
+
+1. Download the Python v.3.6.4 Installer program from this location: [https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe](https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe)
+
+2. Run the program on your machine.
