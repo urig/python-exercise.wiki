@@ -11,3 +11,11 @@ To setup Python on your Windows machine please follow these steps in order:
 3. Mark the checkbox next to "Add Python 3.7 to PATH".
 
 4. Click on "Install Now".
+
+5. If a Windows User Account Control dialog pops up, click on the 'Yes' button to continue with the installation.
+
+6. Once the installer is done you should see this screen:
+
+![](https://raw.githubusercontent.com/wiki/urig/python-exercise/images/setup_win_2.png)
+
+7. Click the "Close" button and you're all setup.
