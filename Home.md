@@ -2,7 +2,7 @@ Welcome to the `python-excercise` wiki!
 
 This wiki website contains the full instructions for your Python rehearsal exercise. 
 
-**Important note:** The exercise is based exclusively on **Python 3**. Python 2 is old, legacy code and so using it is discouraged. In fact, using Python 2 may negatively affect your grade so please avoid it.
+**Important note:** The exercise is based exclusively on **Python 3**. Python 2 is old, [legacy code](https://en.wikipedia.org/wiki/Legacy_code) and so using it is discouraged. In fact, using Python 2 may negatively affect your grade so please avoid it.
 
 ## Reading material
 You are encouraged to refresh your knowledge of Python using these two resources:
