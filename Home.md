@@ -13,14 +13,14 @@ You are encouraged to refresh your knowledge of Python using these two resources
 
 ## Setting up
 
-All tasks are to be implemented using Python 3. The wiki includes instructions for [Setting up on Windows](https://github.com/urig/python-exercise/wiki/Setting-up-on-Windows) and for Setting up on Mac.
+All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for Setting up on Mac.
 
 ## Tasks
 
-* Task 1 - foo
-* Task 2 - bar
+* Task 1: foo
+* Task 2: bar
 * [[Task 3: Calculating Pi]]
-* Task 4 - boo
-* Task 5 - bob
+* Task 4: boo
+* Task 5: bob
 
 ## Submissions
