@@ -19,26 +19,35 @@ A (somewhat oversimplified) unit test for this task could look like this:
         else:
             print("Oh no. It failed.") 
 
-If you run this method and it prints "Yay" then you've completed the task correctly. If it prints "Oh no..." then something went wrong and requires fixing.
+If you run this method and it prints "Yay..." then you've completed the task correctly. If it prints "Oh no..." then something went wrong and requires fixing.
 
 In actuality, unit tests don't use the print() method to indicate success or failure. Instead they use an assertion:
 
-    self.assertEquals(actual, expected)
+        self.assertEquals(actual, expected)
 
 An assertion does nothing on success and throws a detailed exception on failure. The details in the exception are useful for debugging the target code. For example, if the above assertion fails it prints:
 
-> 
+    Traceback (most recent call last):
+      File "c:\dev\urig\python-exercise\task1\task1tests.py", line 9, in test_helloWorld
+        self.assertEquals(actual, expected)
+    AssertionError: 'Hello , World!' != 'Hello, World!'
+    - Hello World!
+    ?      -
+    + Hello, World!
+
+See how the assertion exception gives you both the expected and actual values. In this case, it shows that we've forgotten the comma (,) after "Hello".
+
+## In the Exercise
+We've made available a set of unit tests for all the tasks in the exercise. You can download the test as a .zip file from here: [https://github.com/urig/python-exercise/archive/master.zip](https://github.com/urig/python-exercise/archive/master.zip)
+
+Once you've unzipped the file you'll find a set of folders - one for each task. Each folder contains the unit tests for its task in a file called tests.py. 
+
+To run the tests for a given task (example: task1):
+1. Open a command prompt or terminal. (In windows press the Windows key followed by R. Type 'cmd' and hit enter)
+2. 'cd' to the folder where you've unzipped the zip file.
+3. 'cd task1'
+4. Run the tests with 'python -m unittest'
 
 
 
-
-
-When this code runs
-
-The unit test is in i
-
-Each of the tasks in this exercise has a matching set of unit tests. You can run the unit tests and find out if your code works correctly or not.
-
-
-
-Take for example, task 1
+Each one of the tasks in the exercise has a set of one or more
