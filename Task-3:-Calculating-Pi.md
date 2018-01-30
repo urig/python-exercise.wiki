@@ -6,6 +6,8 @@ In a module called `task3`, write a method `pi()` that implements the following 
 
     π = 4 - 4/3 + 4/5 - 4/7 + 4/9 - 4/11 + 4/13 ...
 
-It is up to you to decide how far down this infinite Taylor series your code goes. Remember that the result you return from your method must be accurate to at least 7 digits after the decimal point.
+The further "down" this infinite series you go, the closer you get to the true value of Pi. Try experimenting with different numbers of iterations over this "loop" to see how many are required to reach the desired accuracy of 7 digits after the decimal point. 
 
-A bit of background on this method of calculating Pi can be found here: Su, Francis E., et al. "[Taylor-made Pi.](https://www.math.hmc.edu/funfacts/ffiles/30001.1-3.shtml)" *Math Fun Facts*.
+Don't worry if your program takes several seconds to complete the computation - This method is one of the least efficient algorithms for approximating the value of Pi.
+
+You can find a bit more theory on this method of calculating Pi here: Su, Francis E., et al. "[Taylor-made Pi.](https://www.math.hmc.edu/funfacts/ffiles/30001.1-3.shtml)" *Math Fun Facts*.
