@@ -40,13 +40,13 @@ See how the assertion exception gives you both the expected and actual values. I
 ## In the Exercise
 We've made available a set of unit tests for all the tasks in the exercise. You can download the test as a .zip file from here: [https://github.com/urig/python-exercise/archive/master.zip](https://github.com/urig/python-exercise/archive/master.zip)
 
-Once you've unzipped the file you'll find a set of folders - one for each task. Each folder contains the unit tests for its task in a file called tests.py. 
+Once you've unzipped the file you'll find a set of folders - one for each task. Each folder contains the unit tests for its task in a file called `tests.py`. 
 
 To run the tests for a given task (example: task1):
-1. Open a command prompt or terminal. (In windows press the Windows key followed by R. Type 'cmd' and hit enter)
-2. 'cd' to the folder where you've unzipped the zip file.
-3. 'cd task1'
-4. Run the tests with 'python -m unittest'
+1. Open a command prompt or terminal. (In windows press the 'Windows' key followed by 'R'. Type `cmd` and hit enter)
+2. `cd` to the folder where you've unzipped the zip file.
+3. `cd task1`
+4. Run the tests with `python -m unittest`
 
 
 
