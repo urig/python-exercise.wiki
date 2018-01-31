@@ -48,11 +48,12 @@ To run the tests for a given task (example: task1):
 3. To run the tests for `task1` use `python -m unittest task1\tests.py`
 4. Successful output would look like this:
 
-    .
-    ----------------------------------------------------------------------
-    Ran 1 test in 0.001s
-    
-    OK
+> .
+>
+> ----------------------------------------------------------------------
+> Ran 1 test in 0.001s
+>    
+> OK
 
 5. You can run the tests for all tasks with the command `python -m unittest`
 
