@@ -45,9 +45,15 @@ Once you've unzipped the file you'll find a set of folders - one for each task. 
 To run the tests for a given task (example: task1):
 1. Open a command prompt or terminal. (In windows press the 'Windows' key followed by 'R'. Type `cmd` and hit enter)
 2. `cd` to the folder where you've unzipped the zip file.
-3. `cd task1`
-4. Run the tests with `python -m unittest`
+3. To run the tests for `task1` use `python -m unittest task1\tests.py`
+4. Successful output would look like this:
 
+    .
+    ----------------------------------------------------------------------
+    Ran 1 test in 0.001s
+    
+    OK
 
+5. You can run the tests for all tasks with the command `python -m unittest`
 
-Each one of the tasks in the exercise has a set of one or more
+Good luck!
