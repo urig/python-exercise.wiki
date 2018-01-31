@@ -17,9 +17,9 @@ All tasks are to be implemented using Python 3. The wiki includes instructions f
 
 ## Tasks
 
-* Task 1: foo
+* [[Task 1 _ Hello, World!]]
 * Task 2: bar
-* [[Task 3: Calculating Pi]]
+* [[Task 3 _ Calculating Pi]]
 * Task 4: boo
 * Task 5: bob
 
