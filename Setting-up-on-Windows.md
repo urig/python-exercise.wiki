@@ -1,5 +1,7 @@
 Note: We'll be using Python v.3.6.4 for this exercise so you'll need Windows 7 or higher. Windows XP and below are not supported.
 
+## Installing
+
 To setup Python on your Windows machine please follow these steps in order:
 
 1. Download the Python v.3.6.4 Installer program from this location: [https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe](https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe)
@@ -20,6 +22,8 @@ To setup Python on your Windows machine please follow these steps in order:
 
 7. Click the "Close" button and you're all setup.
 
+## Verifying
+
 To verify your installation:
 
 1. Press the "Windows" key and the "R" key at the same time to open Windows' "Run" dialog.
@@ -30,3 +34,4 @@ To verify your installation:
 
 4. Your Command Prompt window should now look like this:
 
+![](https://raw.githubusercontent.com/wiki/urig/python-exercise/images/python_in_cmd.png)
