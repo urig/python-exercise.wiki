@@ -13,7 +13,7 @@ You are encouraged to refresh your knowledge of Python using these two resources
 
 ## Setting up
 
-All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for Setting up on Mac.
+All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for [[Setting up on Mac]].
 
 ## Tasks
 
