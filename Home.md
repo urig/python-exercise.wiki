@@ -18,9 +18,9 @@ All tasks are to be implemented using Python 3. The wiki includes instructions f
 ## Tasks
 
 * [[Task 1 _ Hello, World!]]
-* Task 2: bar
+* [[Task 2 _ Data Types]]
 * [[Task 3 _ Calculating Pi]]
-* Task 4: boo
+* [[Task 4 _ Classes]]
 * Task 5: bob
 
 ## Submissions
