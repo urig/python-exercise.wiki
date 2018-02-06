@@ -24,3 +24,8 @@ All tasks are to be implemented using Python 3. The wiki includes instructions f
 * Task 5: bob
 
 ## Submissions
+
+## Getting help
+For any question you may have - either technical or administrative - please don't hesitate to contact me. The email address is: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
+
+Good luck!
