@@ -17,4 +17,4 @@ To calculate the volume of a room you must multiply its `height` by the area of 
 * `RectangleRoom` - area = length times width
 * `CircleRoom` - area = Π times `radius` squared (Πr^2^)
 * `RectangleRoom` - area = The root of 3, divided by 4 times the side-length squared
-!https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
