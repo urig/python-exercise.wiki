@@ -28,7 +28,7 @@ Here is how to calculate the area of the floor for each type of `Room`:
 ## Submission
 Your submission is a Python module called `task4`. The module must contain a class called `House`. The class must contain:
 
-1. A constructor that accepts a `set` of `Room` objects.
+1. A constructor ([__init__ method](https://docs.python.org/3/reference/datamodel.html#object.__init__)) that accepts a `set` of `Room` objects.
 2. The method `calculate_volume()` as described above.
 
 *Tip:* You're encouraged to read through the [[Unit Tests]] for this task as they will give you a feel for how your method will be used. They will also be a powerful tool for verifying that your code work correctly.
