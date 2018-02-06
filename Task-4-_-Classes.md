@@ -4,7 +4,16 @@ In a module called `task4`, create a class called `House`. A `House` contains a 
 
 There are 3 types of rooms:
 * A `RectangleRoom` has a floor like a rectangle. It has a `length`, a `width` and a `height`. All in meters.
-* A `RoundRoom` has a floor like a circle. It has a radius and a `height`.
-* A `TriangleRoom` has a floor like a triangle is shaped like
+* A `CircleRoom` has a floor like a circle. It has a `radius` and a `height`.
+* A `TriangleRoom` has a floor like an equilateral triangle. It has a `side-length` and a `height`.
 
-The goal in this exercise is to implement a method called `get-volume()` in the `House` class. 
+In this exercise you are expected to calculate the metric volume of a `House` instance. You will need to implement a class method in `House`, called `get_volume()`. In the method you will need to:
+1. Iterate over all the rooms in the `House`
+2. Calculate each room's volume
+3. Sum them up
+4. and return the result.
+
+To calculate the volume of a room you must multiply its `height` by the area of its floor:
+* `RectangleRoom` - area = length times width
+* `CircleRoom` - area = Π times `radius` squared (Πr^2^)
+* `RectangleRoom` - area = The root of 3, divided by 4 times the side-length squared
