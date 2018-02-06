@@ -6,7 +6,8 @@ In a module called `task4`, create a class called `House`. A `House` contains a 
 There are 3 distinct types of `Room`s:
 * A `RectangleRoom` has a floor like a rectangle. It has a `length`, a `width` and a `height`. All in meters.
 * A `CircleRoom` has a floor like a circle. It has a `radius` and a `height`.
-* A `TriangleRoom` has a floor like an equilateral triangle. It has a `side-length` and a `height`.
+* A `TriangleRoom` has a floor like an [**equilateral** triangle](https://en.wikipedia.org/wiki/Equilateral_triangle) (Hebrew: משןלש שווה צלעות). It has a `side-length` and a `height`.
+
 ![Diagram of the 3 room types](https://raw.githubusercontent.com/wiki/urig/python-exercise/images/task4_rooms.png)
 
 ## Calculating House Volume
@@ -20,9 +21,9 @@ To calculate the volume of a room you must multiply its `height` by the area of 
 
 Here is how to calculate the area of the floor for each type of `Room`:
 
-* `RectangleRoom` - area = length times width
-* `CircleRoom` - area = Π times `radius` squared ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1fe8294643dfc9f5e4a26825446a26cf03e00348)
-* `RectangleRoom` - area = The root of 3, divided by 4 times the `side-length` squared: ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
+* `RectangleRoom` Floor Area = length times width
+* `CircleRoom` Floor Area = Π times `radius` squared ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1fe8294643dfc9f5e4a26825446a26cf03e00348)
+* `TriangleRoom` Floor Area = The root of 3, divided by 4 times the `side-length` squared: ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
 
 ## Submission
 Your submission is a Python module called `task4`. The module must contain a class called `House` that implements the method `calculate_volume()` as explained above.
