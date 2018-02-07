@@ -2,7 +2,11 @@ Welcome to the `python-excercise` wiki!
 
 This wiki website contains the full instructions for your Python rehearsal exercise. 
 
-**Important note:** The exercise is based exclusively on **Python 3**. Python 2 is old, [legacy code](https://en.wikipedia.org/wiki/Legacy_code) and so using it is discouraged. In fact, using Python 2 may negatively affect your grade so please avoid it.
+## Goal
+The goal of this exercise is to refresh your memory of the Python programming language through hands-on experience. Once you've coded the solutions to the different tasks that make up the exercise you will have a good starting point for other tasks in your curriculum that are implemented in Python.
+
+## Important note
+The exercise is based exclusively on **Python 3**. Python 2 is old, [legacy code](https://en.wikipedia.org/wiki/Legacy_code) and so using it is discouraged. In fact, using Python 2 may negatively affect your grade so please avoid it.
 
 ## Reading material
 You are encouraged to refresh your knowledge of Python using these two resources:
@@ -17,13 +21,30 @@ All tasks are to be implemented using Python 3. The wiki includes instructions f
 
 ## Tasks
 
+The exercise is made up of several distinct and unrelated tasks. Be sure to read these pages carefully and implement accordingly.
+
 * [[Task 1 _ Hello, World!]]
 * [[Task 2 _ Data Types]]
 * [[Task 3 _ Calculating Pi]]
 * [[Task 4 _ Classes]]
-* Task 5: bob
+
+## Grading
+Each task will be graded on correctness and on readability. Be sure to use good class, variable and methods names to make it easy to understand your logic.
+
+The grading key is as follows:
+
+* Task 1 = 10%
+* Task 2 = 20%
+* Task 3 = 30%
+* Task 4 = 40%
 
 ## Submissions
+### Dude date
+The last date for submission is the beginning of your second semester = 11/3/2018.
+
+### What to submit
+If you've followed the instructions carefully, you should 4 folders side by side named `task1`, `task2`, `task3`, and `task4`. Zip the folders together into one file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
+Feel free to include the [[Unit tests]] in your zip as well as a text file with any comments on your submission.
 
 ## Getting help
 For any question you may have - either technical or administrative - please don't hesitate to contact me. The email address is: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
