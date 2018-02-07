@@ -17,7 +17,7 @@ You are encouraged to refresh your knowledge of Python using these two resources
 
 ## Setting up
 
-All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for [[Setting up on Mac]]. If you're using Linux and don't know how to install Python 3 on it, please contact me for help (see [[Getting Help|Getting Help]] below)
+All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for [[Setting up on Mac]]. If you're using Linux and don't know how to install Python 3 on it, please contact me for help (see [Getting Help](#help) below)
 
 ## Tasks
 
@@ -39,7 +39,7 @@ The grading key is as follows:
 * Task 4 = 40%
 
 ## Submissions
-### Dude date
+### Due date
 The last date for submission is the beginning of your second semester = 11/3/2018.
 
 ### What to submit
@@ -47,6 +47,7 @@ If you've followed the instructions carefully, you should 4 folders side by side
 Feel free to include the [[Unit tests]] in your zip as well as a text file with any comments on your submission.
 
 ## Getting help
+<a name="help"></a>
 For any question you may have - either technical or administrative - please don't hesitate to contact me. The email address is: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
 
 Good luck!
