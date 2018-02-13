@@ -40,11 +40,11 @@ The grading key is as follows:
 
 ## Submissions
 ### Due date
-The last date for submission is the beginning of your second semester = 11/3/2018.
+The last date for submission is Thursday 8/3/2018.
 
 ### What to submit
-If you've followed the instructions carefully, you should 4 folders side by side named `task1`, `task2`, `task3`, and `task4`. Zip the folders together into one file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
-Feel free to include the [[Unit tests]] in your zip as well as a text file with any comments on your submission.
+If you've followed the instructions carefully, your code should end up in 4 folders named `task1`, `task2`, `task3`, and `task4`. Zip the folders together into one zip file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il).
+Feel free to include the [[Unit tests]] in your zip. You can _optionally_ include a text file with any remarks you may have that are relevant to your submission.
 
 ## Getting help
 <a name="help"></a>
