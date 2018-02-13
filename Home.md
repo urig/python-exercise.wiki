@@ -8,7 +8,7 @@ The goal of this exercise is to refresh your memory of the Python programming la
 ## Important note
 The exercise is based exclusively on **Python 3**. Python 2 is old, [legacy code](https://en.wikipedia.org/wiki/Legacy_code) and so using it is discouraged. In fact, using Python 2 may negatively affect your grade so please avoid it.
 
-## Reading material
+## Background material
 You are encouraged to refresh your knowledge of Python using these two resources:
 
 1. The official Python 3 [documentation website](https://docs.python.org) and, in particular, the [Python Tutorial](https://docs.python.org/3/tutorial/index.html) contained in it.
