@@ -27,6 +27,7 @@ The exercise is made up of several distinct and unrelated tasks. Be sure to read
 * [[Task 2 _ Data Types]]
 * [[Task 3 _ Calculating Pi]]
 * [[Task 4 _ Classes]]
+* [[Task 5 _ Files]]
 
 ## Grading
 Each task will be graded on correctness and on readability. Be sure to use good class, variable and methods names to make it easy to understand your logic.
