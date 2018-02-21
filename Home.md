@@ -30,21 +30,17 @@ The exercise is made up of several distinct and unrelated tasks. Be sure to read
 * [[Task 5 _ Files]]
 
 ## Grading
-Each task will be graded on correctness and on readability. Be sure to use good class, variable and methods names to make it easy to understand your logic.
+The exercise will not be graded. 
 
-The grading key is as follows:
-
-* Task 1 = 10%
-* Task 2 = 20%
-* Task 3 = 30%
-* Task 4 = 40%
+Solutions to the exercise tasks will be emailed to submitters one day after the last submission date.
 
 ## Submissions
+
 ### Due date
 The last date for submission is Thursday 8/3/2018.
 
 ### What to submit
-If you've followed the instructions carefully, your code should end up in 4 folders named `task1`, `task2`, `task3`, and `task4`. Zip the folders together into one zip file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il).
+If you've followed the instructions carefully, your code should end up in 5 folders named `task1`, `task2`, `task3`, `task4`, and `task5`. Zip the folders together into one zip file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il).
 Feel free to include the [[Unit tests]] in your zip. You can _optionally_ include a text file with any remarks you may have that are relevant to your submission.
 
 ## Getting help
