@@ -6,6 +6,7 @@ So, for example, given a file that contains the sentence "Hello, World!", your c
 
 ## Requirements
 In a module called `task5`, write a method called `reverse_file()`.
+
 The method should accept two arguments:
 * `input_filename` - is the name of the file containing the input
 * `output_filename` - is the name of the file where the output will be saved
