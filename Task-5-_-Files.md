@@ -1,4 +1,4 @@
-The goal of this task is to exercise File operations.
+The goal of this task is to exercise [file operations](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files).
 
 In this task you are expected to read a text file, reverse the order of its contents and save it to a new file.
 
