@@ -5,7 +5,7 @@ In this task you are expected to read a text file, reverse the order of its cont
 So, for example, given a file that contains the sentence "Hello, World!", your code should save a new file with the contents "!dlroW ,olleH".
 
 ## Requirements
-In a module called `task5`, write a method `reverse_file()`.
+In a module called `task5`, write a method called `reverse_file()`.
 The method should accept two arguments:
 * `input_filename` - is the name of the file containing the input
 * `output_filename` - is the name of the file where the output will be saved
